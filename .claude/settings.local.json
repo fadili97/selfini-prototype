@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"Selfini Full Spec EN.docx\" -o spec.md)",
+      "PowerShell(pandoc --version)",
+      "PowerShell($src = \"C:\\\\Users\\\\Med ELFADILY\\\\Downloads\\\\SELFINI\\\\Selfini Full Spec EN.docx\"; $dst = \"C:\\\\Users\\\\Med ELFADILY\\\\Downloads\\\\SELFINI\\\\_unpacked\"; if \\(Test-Path $dst\\) { Remove-Item $dst -Recurse -Force }; Copy-Item $src \"$dst.zip\"; Expand-Archive \"$dst.zip\" -DestinationPath $dst; Remove-Item \"$dst.zip\"; Get-ChildItem $dst\\\\word)"
+    ]
+  }
+}

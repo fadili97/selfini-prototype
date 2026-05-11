@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin — Selfini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>body{background:var(--cream);padding:0}</style>
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="admin-side">
+    <div class="brand">Selfini · Admin</div>
+    <a class="active">📊 Dashboard</a>
+    <a>👥 Users</a>
+    <a>🛍️ Listings</a>
+    <a>🚩 Reports <span style="margin-left:auto;background:var(--terracotta);color:#fff;font-size:11px;padding:2px 7px;border-radius:10px">12</span></a>
+    <a>💳 Subscriptions</a>
+    <a>💬 Conversations</a>
+    <a>📈 Analytics</a>
+    <a style="margin-top:auto;color:#8a7770">🚪 Sign out</a>
+  </aside>
+
+  <main class="admin-main">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+      <h1>Dashboard</h1>
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="search" style="background:#fff;width:240px;border:1px solid var(--border)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3-3"/></svg>
+          <input placeholder="Search…">
+        </div>
+        <div class="avatar" style="background-image:url(https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200&q=70)"></div>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">Active users</div><div class="val">3,482</div><div class="delta">▲ 12.4% vs last month</div></div>
+      <div class="kpi"><div class="lbl">Listings live</div><div class="val">8,217</div><div class="delta">▲ 6.1%</div></div>
+      <div class="kpi"><div class="lbl">Subscriptions</div><div class="val">1,924</div><div class="delta">▲ 18.7%</div></div>
+      <div class="kpi"><div class="lbl">Revenue (MAD)</div><div class="val">94,276</div><div class="delta">▲ 22.0%</div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-bottom:22px">
+      <div class="card"><div class="body">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+          <strong>Revenue this month (MAD)</strong>
+          <select class="select" style="width:auto;padding:6px 10px;font-size:13px"><option>Last 30 days</option><option>Last 7 days</option></select>
+        </div>
+        <svg viewBox="0 0 600 200" style="width:100%;height:200px">
+          <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#B85042" stop-opacity=".35"/><stop offset="1" stop-color="#B85042" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 160 L 50 140 L 100 150 L 150 110 L 200 120 L 250 80 L 300 95 L 350 70 L 400 90 L 450 55 L 500 65 L 550 40 L 600 50 L 600 200 L 0 200 Z" fill="url(#g)"/>
+          <path d="M0 160 L 50 140 L 100 150 L 150 110 L 200 120 L 250 80 L 300 95 L 350 70 L 400 90 L 450 55 L 500 65 L 550 40 L 600 50" fill="none" stroke="#B85042" stroke-width="2.5"/>
+        </svg>
+      </div></div>
+      <div class="card"><div class="body">
+        <strong>Top categories</strong>
+        <div style="margin-top:14px;display:flex;flex-direction:column;gap:10px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>Dresses</span><span style="color:var(--muted)">34%</span></div>
+            <div style="height:6px;background:var(--gray);border-radius:3px;margin-top:4px"><div style="height:100%;width:34%;background:var(--terracotta);border-radius:3px"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>Caftans</span><span style="color:var(--muted)">22%</span></div>
+            <div style="height:6px;background:var(--gray);border-radius:3px;margin-top:4px"><div style="height:100%;width:22%;background:var(--gold);border-radius:3px"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>Handbags</span><span style="color:var(--muted)">15%</span></div>
+            <div style="height:6px;background:var(--gray);border-radius:3px;margin-top:4px"><div style="height:100%;width:15%;background:var(--terracotta);border-radius:3px"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>Shoes</span><span style="color:var(--muted)">12%</span></div>
+            <div style="height:6px;background:var(--gray);border-radius:3px;margin-top:4px"><div style="height:100%;width:12%;background:var(--gold);border-radius:3px"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>Other</span><span style="color:var(--muted)">17%</span></div>
+            <div style="height:6px;background:var(--gray);border-radius:3px;margin-top:4px"><div style="height:100%;width:17%;background:var(--muted);border-radius:3px"></div></div>
+          </div>
+        </div>
+      </div></div>
+    </div>
+
+    <div class="table-toolbar">
+      <strong>Recent reports</strong>
+      <div style="display:flex;gap:8px">
+        <button class="btn ghost sm">Export CSV</button>
+      </div>
+    </div>
+    <table class="data">
+      <thead>
+        <tr><th>ID</th><th>Type</th><th>Target</th><th>Reporter</th><th>Reason</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#R-1042</td><td>Listing</td><td>Caftan emerald</td><td>Salma A.</td><td>Counterfeit</td>
+          <td><span class="pill warn">Pending</span></td>
+          <td><a class="link" style="font-size:13px">Review</a> · <a class="link" style="font-size:13px;color:var(--muted)">Dismiss</a></td>
+        </tr>
+        <tr>
+          <td>#R-1041</td><td>User</td><td>@laila_styles</td><td>Imane B.</td><td>Harassment</td>
+          <td><span class="pill bad">Urgent</span></td>
+          <td><a class="link" style="font-size:13px">Review</a> · <a class="link" style="font-size:13px;color:var(--muted)">Dismiss</a></td>
+        </tr>
+        <tr>
+          <td>#R-1040</td><td>Listing</td><td>Leather bag — tan</td><td>Yasmine R.</td><td>Not as described</td>
+          <td><span class="pill ok">Resolved</span></td>
+          <td><a class="link" style="font-size:13px;color:var(--muted)">View</a></td>
+        </tr>
+        <tr>
+          <td>#R-1039</td><td>Listing</td><td>Wedding takchita</td><td>Nadia K.</td><td>Prohibited item</td>
+          <td><span class="pill warn">Pending</span></td>
+          <td><a class="link" style="font-size:13px">Review</a> · <a class="link" style="font-size:13px;color:var(--muted)">Dismiss</a></td>
+        </tr>
+        <tr>
+          <td>#R-1038</td><td>User</td><td>@kenza.k</td><td>Lina O.</td><td>Spam</td>
+          <td><span class="pill ok">Resolved</span></td>
+          <td><a class="link" style="font-size:13px;color:var(--muted)">View</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="text-align:center;margin-top:18px;color:var(--muted);font-size:12px">Selfini Admin · v1.0 · contact@selfini.ma</p>
+  </main>
+</div>
+</body>
+</html>

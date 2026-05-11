@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout — Selfini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="app-header">
+    <a href="listing.html" class="back-btn" aria-label="Back">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+    </a>
+    <div class="page-title">Checkout</div>
+    <div style="width:36px"></div>
+  </header>
+
+  <main class="main">
+    <div class="section-title">Your order</div>
+    <div class="order-row">
+      <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=200&q=70)"></div>
+      <div class="info">
+        <div style="font-weight:600">Floral summer dress</div>
+        <div style="font-size:12px;color:var(--muted)">Size M · Very good · from Bothayna E.</div>
+        <div class="price" style="margin-top:4px">450 MAD</div>
+      </div>
+    </div>
+
+    <div class="summary">
+      <div class="row"><span>Subtotal</span><span>450 MAD</span></div>
+      <div class="row"><span>Delivery (Amana — 2-3 days)</span><span>30 MAD</span></div>
+      <div class="row"><span>Buyer protection</span><span>15 MAD</span></div>
+      <div class="row total"><span>Total</span><span class="price">495 MAD</span></div>
+    </div>
+
+    <div class="section-title">Payment — CMI Secure</div>
+    <div class="cc-card">
+      <label class="label" style="margin-top:0">Card number</label>
+      <input class="input" placeholder="1234 5678 9012 3456" value="4111 1111 1111 1111">
+      <div class="row">
+        <div>
+          <label class="label">Expires</label>
+          <input class="input" placeholder="MM/YY" value="12/28">
+        </div>
+        <div>
+          <label class="label">CVV</label>
+          <input class="input" placeholder="123" value="•••">
+        </div>
+      </div>
+      <label class="label">Cardholder name</label>
+      <input class="input" value="BOTHAYNA ELBRAHMI">
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px;font-size:12px;color:var(--muted)">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Secured with 3D Secure by CMI Morocco
+      </div>
+    </div>
+
+    <a href="payment-success.html" class="btn gold" style="margin-top:20px">Pay 495 MAD</a>
+    <p class="foot" style="margin-top:14px;font-size:11px">
+      Payment is held in escrow until you confirm receipt of the item.
+    </p>
+  </main>
+</div>
+</body>
+</html>
